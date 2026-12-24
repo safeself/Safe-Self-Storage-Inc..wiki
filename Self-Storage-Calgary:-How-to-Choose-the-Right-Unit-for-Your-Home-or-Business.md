@@ -1,6 +1,6 @@
 _**“Self storage helps during moves, renovations, weddings, new arrivals, downsizing and business growth. Start by listing what you will store and how often you need access, then choose between inside heated units for sensitive items and outside unheated units for hardier belongings. Lockers suit documents and valuables, and businesses can store archived files and bankers boxes. Look for 24/7 access, active monitoring and helpful extras such as dollies and carts. Choosing self storage Calgary residents trust starts with an accurate quote.”**_
 
-<img width="1048" height="936" alt="imgi_54_159303374_110541587772971_4484797104196458685_n_1649791237" src="https://github.com/user-attachments/assets/ceee4d17-4885-49fb-a1f2-809f3acb5232" />
+<img width="748" height="536" alt="imgi_54_159303374_110541587772971_4484797104196458685_n_1649791237" src="https://github.com/user-attachments/assets/ceee4d17-4885-49fb-a1f2-809f3acb5232" />
 
 Most people do not plan to need storage. It arrives with life's changes. A house sells faster than expected and the new one is not ready yet. A baby is on the way and the spare room needs to become a nursery. A parent downsizes and the family is not ready to part with furniture that carries decades of memories. Or a growing business suddenly finds that boxes of records and seasonal stock are crowding out the people who need to work there.
 
@@ -46,7 +46,7 @@ A few practical tips help you avoid paying for space you do not need:
 
 When in doubt, ask for advice when you request a quote. Describing what you plan to store helps the facility suggest a sensible size.
 
-<img width="1048" height="936" alt="imgi_5_222828338_182698307223965_7215591000231416952_n (1)_1649791283" src="https://github.com/user-attachments/assets/1d189377-a604-463e-91f8-3011dadbc8d8" />
+<img width="748" height="536" alt="imgi_5_222828338_182698307223965_7215591000231416952_n (1)_1649791283" src="https://github.com/user-attachments/assets/1d189377-a604-463e-91f8-3011dadbc8d8" />
 
 **Lockers for Documents and Valuables**
 
